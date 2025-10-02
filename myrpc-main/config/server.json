@@ -1,0 +1,25 @@
+{
+    "max_connections": 800000,
+    "ip": "0.0.0.0",
+    "port": 8989,
+    "timeout": 5000,
+    "servers_name_prefix": "rpc",
+
+    "thread_pool_config": {
+        "max_threads": 16,
+        "core_threads": 8,
+        "queue_size": 2000,
+        "keep_alive_time": 30
+    },
+    "service_registry_config": "../config/registry.json",
+
+    "scheduler": {
+        "zk_namespace": "/rpc",
+        "zk_retry_interval": 1000,
+        "zk_host": "localhost",
+        "zk_port": 2181,
+        "load_balance_strategy": "round"
+    },
+
+    "load_balance_strategy": "round"
+}

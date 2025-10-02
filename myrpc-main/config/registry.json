@@ -1,0 +1,16 @@
+{
+    "service_name": "rpc_server",
+    "service_version": "1.0",
+    "registry_nodes": [
+        {
+            "ip_address": "124.221.19.77", 
+            "port": 8989,
+            "weight": 1
+        },
+        {
+            "ip_address": "0.0.0.0",
+            "port": 8989,
+            "weight": 1
+        }
+    ]
+}
